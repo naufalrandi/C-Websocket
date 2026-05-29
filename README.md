@@ -23,3 +23,14 @@ ws://localhost:5081/ws
 ```
 
 Messages are echoed back with an `echo: ` prefix.
+
+## Deploy With Docker Compose
+
+From this project folder:
+
+```bash
+cd /Users/star/Documents/visiongroup/C-Websocket
+docker compose up -d
+```
+
+The compose service publishes this API on port `5081`.

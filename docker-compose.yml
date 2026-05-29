@@ -1,0 +1,12 @@
+services:
+  c-websocket:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: c-websocket
+    restart: unless-stopped
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_URLS: http://+:8080
+    ports:
+      - "5081:8080"
